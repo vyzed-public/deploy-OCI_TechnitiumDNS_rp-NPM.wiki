@@ -36,3 +36,7 @@ systemctl list-units --type=service | grep resolved
 ```
 systemctl status systemd-resolved
 ```
+
+---
+
+### More? Search (DDG): [systemd list services](https://duckduckgo.com/?t=lm&q=systemd%20list%20services&ia=web)
