@@ -32,5 +32,7 @@ systemctl status systemd-resolved
 ### Useful Troubleshooting commands for `resolved` services:
 ```
 systemctl list-units --type=service | grep resolved
+```
+```
 systemctl status systemd-resolved
 ```
