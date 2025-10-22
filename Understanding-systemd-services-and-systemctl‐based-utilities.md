@@ -47,6 +47,10 @@ resolvectl status
 ```
 
 ```
+resolvectl status wlo1
+```
+
+```
 resolvectl flush-caches
 ```
 
