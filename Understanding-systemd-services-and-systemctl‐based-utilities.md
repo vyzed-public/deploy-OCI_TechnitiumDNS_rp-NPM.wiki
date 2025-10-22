@@ -30,6 +30,11 @@ systemctl status systemd-resolved
 ---
 
 ### Useful `systemctl` commands for Troubleshooting `resolved` services:
+Check your existing IP address(es):
+```
+ip a
+```
+
 ```
 systemctl list-units --type=service | grep resolved
 ```
