@@ -34,6 +34,7 @@ Check your existing IP address(es):
 ```
 ip a
 ```
+---
 
 ```
 systemctl list-units --type=service | grep resolved
@@ -41,21 +42,20 @@ systemctl list-units --type=service | grep resolved
 ```
 systemctl status systemd-resolved
 ```
+```
+systemctl restart systemd-resolved
+```
+
+---
 
 ```
 resolvectl status
 ```
-
 ```
 resolvectl status wlo1
 ```
-
 ```
 resolvectl flush-caches
-```
-
-```
-systemctl restart systemd-resolved
 ```
 
 ---
