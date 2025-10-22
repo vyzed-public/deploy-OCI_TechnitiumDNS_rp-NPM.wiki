@@ -51,9 +51,7 @@ systemctl restart systemd-resolved
 ```
 resolvectl status
 ```
-```
-resolvectl status wlo1
-```
+`resolvectl status wlo1`
 ```
 resolvectl flush-caches
 ```
