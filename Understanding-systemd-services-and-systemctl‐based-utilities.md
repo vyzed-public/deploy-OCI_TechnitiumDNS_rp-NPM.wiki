@@ -34,6 +34,16 @@ Check your existing IP address(es):
 ```
 ip a
 ```
+
+---
+
+```
+sudo netplan try
+```
+```
+sudo netplan apply
+```
+
 ---
 
 ```
