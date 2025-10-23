@@ -49,6 +49,12 @@ systemctl restart systemd-resolved
 ---
 
 ```
+systemd-analyze cat-config systemd/resolved.conf
+```
+
+---
+
+```
 resolvectl status
 ```
 `resolvectl status wlo1`
