@@ -55,6 +55,9 @@ systemctl status systemd-resolved
 ```
 systemctl restart systemd-resolved
 ```
+```
+systemctl restart systemd-resolved.service
+```
 
 ---
 
