@@ -24,6 +24,7 @@ To check the status of a specific service, such as `sshd`, use:
 ```
 systemctl status sshd
 systemctl status systemd-resolved
+systemctl status systemd-resolved.service
 ```
 
 
